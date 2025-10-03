@@ -1,0 +1,338 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-size: 2rem;
+    font-family: "Montserrat", sans-serif;
+    box-sizing: border-box;
+}
+
+.page{
+    background-color: rgb(255, 255, 255);
+    width: 60%;
+    height: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex; 
+    flex-direction: row;
+    text-align: center;
+}
+
+.side_bar{
+    text-align: left;
+    background-color: rgb(255, 255, 255);
+    width: 22%;
+    /* margin-left: auto; */
+    /* margin-right: auto; */
+    height: 100%;
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content:start;
+
+}
+
+.main{
+    background-color: rgb(255, 255, 255);
+    width: 78%;
+    /* margin-left: auto; */
+    /* margin-right: auto; */
+
+
+}
+
+
+ul{
+    list-style-type: none;
+}
+
+#logo{
+    margin-top: 175px;
+}
+
+#contact{
+    margin-top: 150px;
+}
+
+li{
+    width: 85%;
+    font-size: 28px;
+    padding: 0.5rem;
+    font-weight: bold;
+    color: rgb(96, 94, 94);
+}
+
+
+li:hover{
+    color: black;
+    background-color: rgb(214, 214, 214);
+}
+
+#cont{
+    font-weight:normal;
+    font-size: 22px;
+    color: rgb(0, 0, 0);
+}
+
+summary, strong{
+    color: rgb(0, 0, 0);
+    font-size: 26px;
+}
+
+
+.heading{
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 0  1rem 0;
+}
+
+
+
+#top_picture{
+    position: relative;
+}
+
+
+
+#content_top_picture{
+    text-align: left;
+    position: absolute;
+    background-color: transparent;
+    color: #fff;
+    top: 200px;
+    margin-left: 37px;
+}
+
+h1{
+    font-weight:lighter;
+    font-size: 100px;
+    padding: 0.6rem;
+}
+h2{
+    font-weight:lighter;
+    font-size:55px;
+    padding: 0.6rem;
+}
+h3{
+    font-weight:lighter;
+    font-size: 40px;
+    padding-top: 1.5rem;
+    padding-left: 0;
+}
+h4{
+    padding-top: 0.8rem;
+    font-weight:lighter;
+    font-size:37px;
+} 
+
+
+button{
+    font-size: 27px;
+    padding: 0.7rem 1.2rem 0.7rem 1.2rem;
+    margin-left:1rem;
+    background-color: black;
+    color: white;
+    border-width: 0;
+}
+
+button:hover{
+    color: black;
+    background-color: lightgrey;
+}
+
+
+#pricing{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#row_1, #row_2{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    margin-bottom: 0.8rem;
+}
+
+
+span{
+    width: 22%;
+}
+
+
+#price_images{
+    width: 100%;
+    filter: grayscale(70%);
+}
+
+
+h5{
+    text-align: left;
+    font-weight:600;
+    font-size: 22px;
+}
+
+h6{
+    text-align: left;
+    font-size: 20px;
+    font-weight: lighter;
+}
+
+h7{
+    padding: 0.5rem;
+    padding-left: 0;
+    padding-bottom: 0.7rem;
+    display: block;
+    text-align: left;
+    font-size: 25px;
+    font-weight: lighter;
+    color: rgb(65, 64, 64);
+}
+
+
+#Subscribe{
+    height: 380px;
+    background-color: black;
+    padding: 1rem;
+    text-align: left;
+    font-size: 0;
+}
+
+#Subscribe > h2{
+    color: #fff;
+    font-weight: 100;
+    padding-top: 1rem;
+    padding-bottom: 0.5rem;
+    padding-left: 0;
+    font-size: 40px;
+}
+
+#Subscribe > p{
+    color: #fff;
+    font-weight: 100;
+    padding-top: 1rem;
+    padding-bottom: 0;
+    font-size: 20px;
+}
+
+
+#Subscribe > input{
+    color: #fff;
+    font-weight: 100;
+    margin-top: 0.4rem;
+    padding: 0.5rem;
+    font-size: 20px;
+}
+
+#Subscribe > input[type="email"]{
+    width: 100%;
+    display: block;
+}
+
+#Subscribe > input[type="submit"]{
+    background-color: red;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+
+#more_info{
+    background-color: rgb(241, 241, 241);
+    height: 600px;
+    padding: 0.7rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
+#info_user{
+    margin-top: 100px;
+    width: 35%;
+}
+
+#nav_info{
+    margin-top: 100px;
+}
+
+#info{
+    margin-top: 100px;
+    text-align: left;
+}
+
+#info_user > h2, #more_info > #nav_info > h2, #info > h2{
+    padding: 0.2rem;
+    margin: 0;
+    font-size: 25px;
+    font-weight: 100;
+}
+
+#info_user > h3{
+    padding: 0.5rem;
+    margin: 0;
+    font-size: 18px;
+}
+
+#info_user > input{
+    width: 100%;
+    display: block;
+    font-size: 16px;
+    padding: 0.3rem;
+    padding-top: 0.3rem;
+    padding-bottom: 0.3rem;
+    margin-bottom: 0.5rem;
+    border-width: 1px;
+}
+
+#info_user > input[type="submit"]{
+    background-color: black;
+    color: #ffffff;
+}
+
+#more_info > nav{
+    width: 35%;
+    text-align: center;
+}
+
+#more_info > #nav_info > a{
+    font-size: 20px;
+    padding: 0.3rem;
+    margin: 0;
+    color: #484747;
+    display: block;
+}
+
+#more_info > div{
+    width: 25%;
+}
+
+
+#info > h5{
+    font-size: 20px;
+    padding: 0.3rem;
+    font-weight: 100;
+}
+
+
+
+#powered{
+    padding: 1.2rem;
+    height: 100px;
+    background-color: black;
+    color: white;
+    display: block;
+    font-size: 20px;
+}
+a{
+    color: white;
+    font-size: 20px;
+}
+
+
+
+
+
+
